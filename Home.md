@@ -11,9 +11,9 @@ DFG Specification
 - [DFG APIs](DFG%20APIs.md)
 
 Operator Specification
-- [Operator Data Model](http://10.0.82.50:8888/rdcn/faird/blob/master/doc/Operator.md)
-- [Operator Development Specification (Python)](http://10.0.82.50:8888/rdcn/operator-config-python/blob/master/README.md)
-- [Operator Development Specification (Java)](http://10.0.82.50:8888/rdcn/operator-config-java/blob/master/README.md)
+- [Operator Data Model]()
+- [Operator Development Specification (Python)](Operator-Development-Specification-Python.md)
+- [Operator Development Specification (Java)](Operator-Development-Specification-Python.md)
 
 
 Parser Specification

@@ -6,5 +6,5 @@ Programming Model: Dataset, DataFrame, MetaData
 
 
 >  DFG Programing Data Model
->  *  [Dataset](http://10.0.82.50:8888/rdcn/faird/blob/master/doc/Dataset.md)
->  *  [DataFrame](http://10.0.82.50:8888/rdcn/faird/blob/master/doc/DataFrame.md)
+>  *  [Dataset Data Model](Dataset-Data-Model.md)
+>  *  [DataFrame Data Model](DataFrame-Data-Model.md)

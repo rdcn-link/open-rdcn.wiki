@@ -6,7 +6,7 @@ DFG Specification
 - [DFG Overview](DFG%20overview.md) 
 - [DFG Abstract Data Model](DFG%20Abstract%20Data%20Model.md)
 - [DFG Programming Data Model](DFG%20Programming%20Model.md)
-- [.dfgp Format](dfgp%20Format.md)
+- [.dfgp Format](.dfgp%20Format.md)
 - [DFG Library](DFG%20Library.md)
 - [DFG APIs](DFG%20APIs.md)
 

@@ -2,7 +2,7 @@
 The Data Frame Graph (DFG) implements a model for managing and storing data. The model includes an abstract data model and an abstract storage model (the data format), and libraries to implement the abstract model and to map the storage model to different storage mechanisms. The DFG library provides a programming interface to a concrete implementation of the abstract models. The library also implements a model of data transfer, an efficient movement of data from one stored representation to another stored representation. 
 
 The figure below illustrates the relationships between the models and implementations.
-<img src=./images/DFG-models-and-implementations.png width=60% />
+![DFG-models-and-implementations](https://github.com/rdcn-link/open-rdcn/assets/53132841/0be3c29c-825b-4fa2-83be-85206d7b9f6e)
 
 - **[DFG Abstract Data Model](DFG%20Abstract%20Data%20Model.md)** is a conceptual model of data, data types, and data organization. The abstract data model is independent of storage medium or programming environment.
 - **[DFG Storage Model](dfgp%20Format.md)** is a standard representation for the objects of the abstract data model. The `.dfgp` File Format Specification defines the storage model.

@@ -1,7 +1,7 @@
 # DFG Abstract Data Model
 he Abstract Data Model uses the Web Ontology Language (OWL) to describe rich and complex knowledge within a dataset. It is defined by W3C public and RDCN public.
 
-<img src=./images/dfg-abstract-data-model.png width=60%>
+![dfg-abstract-data-model](https://github.com/rdcn-link/open-rdcn/assets/53132841/91976585-b13f-47ad-a280-6b2bd272ae3b)
 
 W3C public in DFG Abstract Data Model:
 
